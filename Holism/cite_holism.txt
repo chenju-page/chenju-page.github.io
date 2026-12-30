@@ -1,0 +1,8 @@
+@inproceedings{wang2024advancing,
+  title={Advancing Myopia To Holism: Fully Contrastive Language-Image Pre-training},
+  author={Wang, Haicheng and Ju, Chen and Lin, Weixiong and Xiao, Shuai and Chen, Mengting and Huang, Yixuan and Liu, Chang and Yao, Mingshuai and Lan, Jinsong and Chen, Ying and Liu, Qingwen and Wang Yanfeng},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  journal={arXiv preprint arXiv:2412.00440},
+  year={2025}
+}
+

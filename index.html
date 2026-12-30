@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chen Ju (鞠陈) — Research Scientist & Technical Lead (Alibaba Star) at Alibaba Group. Multimodal foundation models and agentic systems — from tokens to agents, from alignment to understanding to generation.">
+  <title>Chen Ju (鞠陈)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%231B365D'/%3E%3Ctext%20x='32'%20y='42'%20font-family='Georgia,serif'%20font-size='28'%20font-weight='bold'%20text-anchor='middle'%20fill='%23ffffff'%3ECJ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#top">Chen Ju</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#research">Research</a>
+        <a href="#patents">Patents</a>
+        <a href="#experience">Experience &amp; Honors</a>
+        <a href="#service">Academic Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============ 1. Hero ============ -->
+    <section class="hero" id="about" aria-labelledby="name">
+      <div class="hero-top">
+        <div class="hero-id">
+          <h1 id="name">Chen Ju <span class="name-zh" lang="zh-Hans">鞠陈</span></h1>
+          <p class="role" id="hero-role"></p>
+          <p class="tagline" id="hero-tagline"></p>
+        </div>
+        <img class="portrait" src="images/me.jpg" width="480" height="672" alt="Portrait of Chen Ju" loading="eager">
+      </div>
+      <div class="bio" id="hero-bio"></div>
+    </section>
+
+    <!-- ============ 2. Contact & key metrics: one row of four tiles ============ -->
+    <section class="highlights" aria-label="Contact and key metrics">
+      <div class="quick-row">
+        <div class="quick-tile">
+          <ul class="quick-list" id="contact-list"></ul>
+        </div>
+        <a class="quick-tile" href="https://scholar.google.com/citations?user=b2jNn10AAAAJ" target="_blank" rel="noopener">
+          <span class="quick-line" id="gs-stats"></span>
+        </a>
+        <a class="quick-tile" href="https://arxiv.org/abs/2112.04478" target="_blank" rel="noopener">
+          <span class="quick-line" id="fl-line"></span>
+        </a>
+        <a class="quick-tile" href="#experience"><b>Honors →</b></a>
+      </div>
+    </section>
+
+    <!-- ============ 3. News ============ -->
+    <section id="news" aria-labelledby="h-news">
+      <h2 id="h-news">News</h2>
+      <ul class="news-list" id="news-list"></ul>
+    </section>
+
+    <!-- ============ 4. Research (interests + publications) ============ -->
+    <section id="research" aria-labelledby="h-research">
+      <h2 id="h-research">Research</h2>
+      <h3 class="pub-h3 ri-h" id="h-interests">Interests</h3>
+      <div class="directions" id="directions" aria-label="Interests"></div>
+
+      <div class="pub-block" id="publications">
+        <div class="pub-head">
+          <h3 class="pub-h3" id="h-publications">Publications</h3>
+          <div class="tabs" role="tablist" aria-label="Publication views">
+            <button class="tab" role="tab" id="tab-rsi" aria-controls="pub-list" aria-selected="false" data-view="rsi">Token RSI</button>
+            <button class="tab" role="tab" id="tab-topic" aria-controls="pub-list" aria-selected="true" data-view="topic">By Topic</button>
+            <button class="tab" role="tab" id="tab-year" aria-controls="pub-list" aria-selected="false" data-view="year">By Year</button>
+          </div>
+        </div>
+        <div id="pub-list" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ 5. Patents ============ -->
+    <section id="patents" aria-labelledby="h-patents">
+      <h2 id="h-patents">Patents</h2>
+      <ol class="patent-list" id="patent-list"></ol>
+    </section>
+
+    <!-- ============ 6. Experience & Honors ============ -->
+    <section id="experience" aria-labelledby="h-experience">
+      <h2 id="h-experience">Experience &amp; Honors</h2>
+      <ul class="exp-list" id="exp-list"></ul>
+    </section>
+
+    <!-- ============ 8. Academic Service ============ -->
+    <section id="service" aria-labelledby="h-service">
+      <h2 id="h-service">Academic Service</h2>
+      <div id="service-list"></div>
+    </section>
+
+    <footer class="site-footer">
+      <span>© 2026 Chen Ju <span lang="zh-Hans">鞠陈</span> · Hangzhou, China · <a href="https://github.com/ju-chen" target="_blank" rel="noopener">GitHub</a></span>
+      <span>Last updated: Dec 2026 · <a href="#top">Back to top ↑</a></span>
+    </footer>
+  </main>
+
+  <script src="assets/data.js"></script>
+  <script>
+  (function () {
+    "use strict";
+    var $ = function (s) { return document.querySelector(s); };
+
+    /* ---------- Hero ---------- */
+    $("#hero-role").textContent = PROFILE.role;
+    $("#hero-bio").innerHTML = PROFILE.bio.map(function (p) { return "<p>" + p + "</p>"; }).join("");
+    $("#hero-tagline").textContent = TAGLINE;
+
+    /* ---------- Contact & key metrics: four tiles ---------- */
+    var contactRows = PROFILE.emails.map(function (e) {
+      return '<li><b>Email:</b> <a href="mailto:' + e + '">' + e + "</a></li>";
+    });
+    PROFILE.links.forEach(function (l) {
+      if (l.label === "Google Scholar") return;
+      contactRows.push('<li><b>' + l.label + ':</b> <a href="' + l.url + '" target="_blank" rel="noopener">' + (l.text || l.label) + "</a></li>");
+    });
+    $("#contact-list").innerHTML = contactRows.join("");
+    $("#gs-stats").innerHTML = "<b>Google Scholar:</b> " + GS_METRICS.citations + " citations<br>h-index <b>" + GS_METRICS.hIndex + "</b> · i10-index <b>" + GS_METRICS.i10 + "</b><br><span class=\"asof\">As of Dec 2026</span>";
+    $("#fl-line").innerHTML = "<b>Flagship First-Author Paper:</b> " + FLAGSHIP.name + "<br>" + FLAGSHIP.n + " citations · " + FLAGSHIP.tag;
+
+    /* ---------- Shared formatters ---------- */
+    function fmtAuthor(a, withStar) {
+      var m = a.match(/^(.*?)([*†]+)?$/);
+      var name = m[1], marks = m[2] || "";
+      if (name === "Chen Ju") name = '<strong class="me">Chen Ju</strong>';
+      var mk = "";
+      if (withStar && marks.indexOf("*") >= 0) mk += "*";
+      if (marks.indexOf("†") >= 0) mk += "\u2709";
+      return name + (mk ? '<sup class="mk">' + mk + "</sup>" : "");
+    }
+    function authorsHtml(p) {
+      var me = p.authors.filter(function (a) { return a.indexOf("Chen Ju") === 0; })[0] || "";
+      var iMe = p.authors.indexOf(me);
+      var starOnName = me.indexOf("*") >= 0 && iMe > 0;
+      var list = p.authors;
+      if (list.length > 10) {
+        var headN = Math.max(5, iMe + 1);
+        if (headN + 4 < list.length) {
+          list = list.slice(0, headN).concat(["…"], list.slice(list.length - 4));
+        }
+      }
+      var out = list.map(function (a) { return a === "…" ? "…" : fmtAuthor(a, starOnName); }).join(", ");
+      return out;
+    }
+    function badgeHtml(b) {
+      return '<span class="badge' + (b.hot ? " hot" : "") + (b.cite ? " cite" : "") + (b.green ? " green" : "") + '">' + b.t + "</span>";
+    }
+    function titleHref(p) {
+      return p.links.project || p.links.paper || p.links.arxiv || "#";
+    }
+    var byId = {};
+    PAPERS.forEach(function (p) { byId[p.id] = p; });
+
+    $("#directions").innerHTML = RESEARCH_INTERESTS.map(function (a, i) {
+      var more = a.wide
+        ? '<a class="dir-more" href="#publications" data-view="rsi">Learn More →</a>'
+        : '<a class="dir-more" href="#publications" data-topic="' + (i + 1) + '">Learn More →</a>';
+      return '<div class="dir' + (a.wide ? " dir-wide" : "") + '"><p class="dir-t">' + a.title + '</p><p class="dir-d">' + a.desc + "</p>" + more + "</div>";
+    }).join("");
+    Array.prototype.forEach.call(document.querySelectorAll("#directions .dir-more"), function (el) {
+      el.addEventListener("click", function () {
+        if (el.getAttribute("data-view") === "rsi") { selectView("rsi"); return; }
+        selectView("topic");
+        var t = el.getAttribute("data-topic");
+        var blk = t && document.querySelector("#pub-list .area-block:nth-child(" + t + ")");
+        if (blk) setTimeout(function () { blk.scrollIntoView(); }, 0);
+      });
+    });
+
+    /* ---------- Publications (Selected / By Topic / By Year) ---------- */
+    var ORDER = {};
+    PAPERS.forEach(function (p, i) { ORDER[p.id] = i; });
+    var byYearDesc = function (a, b) { return (b.year - a.year) || (ORDER[a.id] - ORDER[b.id]); };
+
+    function card(p) {
+      var b = (p.badges || []).map(badgeHtml).join("");
+      return '<article class="paper">' +
+        '<h4 class="p-title"><a href="' + titleHref(p) + '" target="_blank" rel="noopener">' + p.title + "</a>" +
+        '<span class="venue">' + p.venue + "</span>" +
+        (b ? '<span class="p-badges">' + b + "</span>" : "") + "</h4>" +
+        '<p class="authors">' + authorsHtml(p) + "</p>" +
+        (p.summary ? '<p class="summary">' + p.summary + "</p>" : "") +
+        "</article>";
+    }
+
+    function rsiRow(it, noTag) {
+      var p = byId[it.id];
+      if (!p) return "";
+      var tag = it.tag.charAt(0).toUpperCase() + it.tag.slice(1);
+      return '<img class="rsi-thumb" src="assets/img/rsi/' + p.id + '.jpg" alt="" loading="lazy">' +
+        '<div class="rsi-body">' +
+          (noTag ? "" : '<div class="rsi-tag-big">' + tag + "</div>") +
+          '<div class="rsi-line"><a href="' + titleHref(p) + '" target="_blank" rel="noopener">' + p.title + "</a></div>" +
+          '<div class="rsi-meta"><span class="venue inline">' + p.venue + "</span></div>" +
+        "</div>";
+    }
+
+    function renderPubs(view) {
+      var html = "";
+      if (view === "topic") {
+        AREAS.forEach(function (area, idx) {
+          var items = PAPERS.filter(function (p) { return p.area === area.id; }).sort(function (a, b) {
+            return ((GS_CITES[b.id] || 0) - (GS_CITES[a.id] || 0)) || (ORDER[a.id] - ORDER[b.id]);
+          });
+          html += '<div class="area-block">' +
+            '<h3 class="area-title">' + area.title + "</h3>" +
+            items.map(card).join("") + "</div>";
+        });
+      } else if (view === "rsi") {
+        html = '<div class="rsi-wrap">' +
+          '<p class="rsi-lead">' + TOKEN_RSI.lead + "</p>" +
+          '<figure class="figure rsi-fig"><img src="assets/token_orchestration.svg" width="800" height="360" alt="Token RSI loop — Data (see, hear, govern) → Modeling (pre-train, post-train, collaborate) → Condensation (prune, tokenize, chain) → Deployment (search, evaluate, generate) → backflow to Data" loading="lazy"></figure>' +
+          '<div class="rsi-grid">' +
+          TOKEN_RSI.stages.map(function (st, i) {
+            var block = '<div class="rsi-stage"><h4 class="rsi-h"><span class="rsi-name">' + st.name + "</span></h4>" +
+              '<ul class="rsi-items">' + st.items.map(function (it) { return "<li>" + rsiRow(it) + "</li>"; }).join("") + "</ul></div>";
+            if (i === 1) block += '<div class="rsi-back"><h4 class="rsi-h"><span class="rsi-name">Backflow</span></h4><ul class="rsi-items"><li>' + rsiRow(TOKEN_RSI.backflow) + "</li></ul></div>";
+            return block;
+          }).join("") +
+          "</div>" +
+          "</div>";
+      } else { /* by year */
+        var years = [];
+        PAPERS.forEach(function (p) { if (years.indexOf(p.year) < 0) years.push(p.year); });
+        years.sort(function (a, b) { return b - a; });
+        years.forEach(function (y) {
+          var items = PAPERS.filter(function (p) { return p.year === y; }).sort(function (a, b) { return ORDER[a.id] - ORDER[b.id]; });
+          html += '<div class="area-block"><h3 class="area-title">' + y + "</h3>" +
+            items.map(card).join("") + "</div>";
+        });
+      }
+      $("#pub-list").innerHTML = html;
+    }
+
+    var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+    function selectView(view) {
+      tabs.forEach(function (t) {
+        var on = t.getAttribute("data-view") === view;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      renderPubs(view);
+    }
+    tabs.forEach(function (t) {
+      t.addEventListener("click", function () { selectView(t.getAttribute("data-view")); });
+    });
+    selectView("topic"); // default view
+    try {
+      var q = new URLSearchParams(location.search).get("view");
+      if (q === "topic" || q === "year" || q === "rsi") selectView(q);
+    } catch (e) { /* ignore */ }
+
+    /* ---------- News ---------- */
+    $("#news-list").innerHTML = NEWS.map(function (n) {
+      return '<li><span class="yr">[' + n.year + ']</span><span>' + n.html + "</span></li>";
+    }).join("");
+
+    /* ---------- Patents ---------- */
+    $("#patent-list").innerHTML = PATENTS.map(function (p) {
+      var st = p.status === "Granted" ? "Granted" : "Pending";
+      var url = "https://patents.google.com/patent/" + p.no + "/zh";
+      return '<li class="patent' + (p.note ? " wide" : "") + '">' +
+        '<div class="pt-t"><a href="' + url + '" target="_blank" rel="noopener">' + p.title + "</a></div>" +
+        '<div class="pt-m"><span class="pt-tag ' + (p.status === "Granted" ? "g" : "p") + '">' + st + " " + p.date.slice(0, 4) + "</span> " +
+          p.no + " · App. " + p.app + " · Inventor #" + p.pos +
+          (p.note ? ' · <em>' + p.note + "</em>" : "") +
+        "</div></li>";
+    }).join("");
+
+    /* ---------- Experience & Honors — one timeline, newest first ---------- */
+    var timeline = [];
+    EXPERIENCE.forEach(function (e) { timeline.push({ y: parseInt(e.yr, 10), exp: e }); });
+    HONORS.forEach(function (h) { timeline.push({ y: parseInt(h.year, 10), hon: h }); });
+    timeline.sort(function (a, b) { return b.y - a.y; });
+    $("#exp-list").innerHTML = timeline.map(function (t) {
+      if (t.exp) {
+        var e = t.exp;
+        return '<li><span class="yr">' + e.yr + "</span><div>" +
+          '<div class="exp-t">' + e.title + "</div>" +
+          '<div class="exp-o">' + e.org + "</div>" +
+          (e.note ? '<div class="exp-n">' + e.note + "</div>" : "") +
+          "</div></li>";
+      }
+      if (t.hon.sub) {
+        return '<li><span class="yr">' + t.hon.year + '</span><div><div class="exp-h">' + t.hon.html + '</div><div class="exp-o">' + t.hon.sub + "</div></div></li>";
+      }
+      return '<li><span class="yr">' + t.hon.year + "</span><span>" + t.hon.html + "</span></li>";
+    }).join("");
+
+    /* ---------- Academic Service ---------- */
+    $("#service-list").innerHTML = SERVICE.map(function (s) {
+      return '<p class="service-row"><span class="k">' + s.k + ':</span> ' + s.v + "</p>";
+    }).join("");
+  })();
+  </script>
+</body>
+</html>
