@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Chen Ju (鞠陈) — Research Scientist & Technical Lead (Alibaba Star) at Alibaba Group. Multimodal foundation models and agentic systems — from tokens to agents, from alignment to understanding to generation.">
+  <meta name="description" content="Chen Ju (鞠陈) — Multimodal Alignment Technical Lead & Research Scientist (Alibaba Star) at Alibaba Future Life Laboratory. Token Orchestration Toward Recursive Self-Improvement for multimodal foundation models and agentic systems.">
   <title>Chen Ju (鞠陈)</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%231B365D'/%3E%3Ctext%20x='32'%20y='42'%20font-family='Georgia,serif'%20font-size='28'%20font-weight='bold'%20text-anchor='middle'%20fill='%23ffffff'%3ECJ%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/style.css">
@@ -72,8 +72,8 @@
         <div class="pub-head">
           <h3 class="pub-h3" id="h-publications">Publications</h3>
           <div class="tabs" role="tablist" aria-label="Publication views">
-            <button class="tab" role="tab" id="tab-rsi" aria-controls="pub-list" aria-selected="false" data-view="rsi">Token RSI</button>
-            <button class="tab" role="tab" id="tab-topic" aria-controls="pub-list" aria-selected="true" data-view="topic">By Topic</button>
+            <button class="tab" role="tab" id="tab-rsi" aria-controls="pub-list" aria-selected="true" data-view="rsi">Token RSI</button>
+            <button class="tab" role="tab" id="tab-topic" aria-controls="pub-list" aria-selected="false" data-view="topic">By Topic</button>
             <button class="tab" role="tab" id="tab-year" aria-controls="pub-list" aria-selected="false" data-view="year">By Year</button>
           </div>
         </div>
@@ -219,14 +219,13 @@
       } else if (view === "rsi") {
         html = '<div class="rsi-wrap">' +
           '<p class="rsi-lead">' + TOKEN_RSI.lead + "</p>" +
-          '<figure class="figure rsi-fig"><img src="assets/token_orchestration.svg" width="800" height="360" alt="Token RSI loop — Data (see, hear, govern) → Modeling (pre-train, post-train, collaborate) → Condensation (prune, tokenize, chain) → Deployment (search, evaluate, generate) → backflow to Data" loading="lazy"></figure>' +
+          '<figure class="figure rsi-fig"><img src="assets/token_orchestration.svg" width="960" height="206" alt="Token Orchestration Toward RSI — Data (Tokenize, Govern) → Modeling (Pre-Train, Post-Train) → Condensation (Compress, Latent CoT) → Deployment (Scale Deploy, Evaluate) → Backflow → Data" loading="lazy"></figure>' +
           '<div class="rsi-grid">' +
-          TOKEN_RSI.stages.map(function (st, i) {
-            var block = '<div class="rsi-stage"><h4 class="rsi-h"><span class="rsi-name">' + st.name + "</span></h4>" +
+          TOKEN_RSI.stages.map(function (st) {
+            return '<div class="rsi-stage"><h4 class="rsi-h"><span class="rsi-name">' + st.name + "</span></h4>" +
               '<ul class="rsi-items">' + st.items.map(function (it) { return "<li>" + rsiRow(it) + "</li>"; }).join("") + "</ul></div>";
-            if (i === 1) block += '<div class="rsi-back"><h4 class="rsi-h"><span class="rsi-name">Backflow</span></h4><ul class="rsi-items"><li>' + rsiRow(TOKEN_RSI.backflow) + "</li></ul></div>";
-            return block;
           }).join("") +
+          '<div class="rsi-back"><h4 class="rsi-h"><span class="rsi-name">Backflow</span></h4><ul class="rsi-items"><li>' + rsiRow(TOKEN_RSI.backflow) + "</li></ul></div>" +
           "</div>" +
           "</div>";
       } else { /* by year */
@@ -253,7 +252,7 @@
     tabs.forEach(function (t) {
       t.addEventListener("click", function () { selectView(t.getAttribute("data-view")); });
     });
-    selectView("topic"); // default view
+    selectView("rsi"); // default view
     try {
       var q = new URLSearchParams(location.search).get("view");
       if (q === "topic" || q === "year" || q === "rsi") selectView(q);

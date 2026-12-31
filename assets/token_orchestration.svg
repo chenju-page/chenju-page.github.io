@@ -1,70 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 206" width="960" height="206" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
   <defs>
-    <marker id="rsiArrow" markerWidth="7" markerHeight="6" refX="6.6" refY="3" orient="auto">
-      <polygon points="0 0, 7 3, 0 6" fill="#1B365D"/>
+    <marker id="arrNavy" markerWidth="8" markerHeight="7" refX="7.2" refY="3.5" orient="auto">
+      <polygon points="0 0.5, 8 3.5, 0 6.5" fill="#1B365D"/>
+    </marker>
+    <marker id="arrGreen" markerWidth="8" markerHeight="7" refX="7.2" refY="3.5" orient="auto">
+      <polygon points="0 0.5, 8 3.5, 0 6.5" fill="#1D5B3A"/>
     </marker>
   </defs>
 
-  <rect width="800" height="360" fill="#FFFFFF"/>
+  <rect width="960" height="206" fill="#FFFFFF"/>
 
-  <!-- 1 · Data (top-left) -->
+  <!-- 1 · Data (cx=120) -->
   <g>
-    <rect x="100" y="22" width="160" height="32" rx="5" fill="#1B365D"/>
-    <text x="180" y="44" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">Data</text>
-    <path d="M 180 54 L 180 68 M 80 68 L 280 68 M 80 68 L 80 80 M 180 68 L 180 80 M 280 68 L 280 80" fill="none" stroke="#1B365D" stroke-opacity="0.55" stroke-width="1.4"/>
-    <rect x="32" y="80" width="96" height="30" rx="4" fill="#F4F6F9" stroke="#1B365D" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="80" y="100" fill="#1F2937" font-size="16" font-weight="600" text-anchor="middle">see</text>
-    <rect x="132" y="80" width="96" height="30" rx="4" fill="#F4F6F9" stroke="#1B365D" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="180" y="100" fill="#1F2937" font-size="16" font-weight="600" text-anchor="middle">hear</text>
-    <rect x="232" y="80" width="96" height="30" rx="4" fill="#F4F6F9" stroke="#1B365D" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="280" y="100" fill="#1F2937" font-size="16" font-weight="600" text-anchor="middle">govern</text>
+    <rect x="44" y="14" width="152" height="34" rx="6" fill="#1B365D"/>
+    <text x="120" y="36.5" fill="#FFFFFF" font-size="16" font-weight="700" text-anchor="middle">Data</text>
+    <path d="M 120 48 L 120 62 M 63 62 L 177 62 M 63 62 L 63 74 M 177 62 L 177 74" fill="none" stroke="#1B365D" stroke-opacity="0.52" stroke-width="1.4"/>
+    <rect x="10" y="74" width="106" height="30" rx="5" fill="#F5F7FA" stroke="#1B365D" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="63" y="93.5" fill="#1F2937" font-size="13" font-weight="600" text-anchor="middle">Tokenize</text>
+    <rect x="124" y="74" width="106" height="30" rx="5" fill="#F5F7FA" stroke="#1B365D" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="177" y="93.5" fill="#1F2937" font-size="13" font-weight="600" text-anchor="middle">Govern</text>
   </g>
 
-  <!-- 2 · Modeling (top-right) -->
+  <!-- 2 · Modeling (cx=360) -->
   <g>
-    <rect x="540" y="22" width="160" height="32" rx="5" fill="#1B365D"/>
-    <text x="620" y="44" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">Modeling</text>
-    <path d="M 620 54 L 620 68 M 520 68 L 720 68 M 520 68 L 520 80 M 620 68 L 620 80 M 720 68 L 720 80" fill="none" stroke="#1B365D" stroke-opacity="0.55" stroke-width="1.4"/>
-    <rect x="472" y="80" width="96" height="30" rx="4" fill="#F4F6F9" stroke="#1B365D" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="520" y="100" fill="#1F2937" font-size="16" font-weight="600" text-anchor="middle">pre-train</text>
-    <rect x="572" y="80" width="96" height="30" rx="4" fill="#F4F6F9" stroke="#1B365D" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="620" y="100" fill="#1F2937" font-size="16" font-weight="600" text-anchor="middle">post-train</text>
-    <rect x="672" y="80" width="96" height="30" rx="4" fill="#F4F6F9" stroke="#1B365D" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="720" y="100" fill="#1F2937" font-size="16" font-weight="600" text-anchor="middle">collaborate</text>
+    <rect x="284" y="14" width="152" height="34" rx="6" fill="#1B365D"/>
+    <text x="360" y="36.5" fill="#FFFFFF" font-size="16" font-weight="700" text-anchor="middle">Modeling</text>
+    <path d="M 360 48 L 360 62 M 303 62 L 417 62 M 303 62 L 303 74 M 417 62 L 417 74" fill="none" stroke="#1B365D" stroke-opacity="0.52" stroke-width="1.4"/>
+    <rect x="250" y="74" width="106" height="30" rx="5" fill="#F5F7FA" stroke="#1B365D" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="303" y="93.5" fill="#1F2937" font-size="13" font-weight="600" text-anchor="middle">Pre-Train</text>
+    <rect x="364" y="74" width="106" height="30" rx="5" fill="#F5F7FA" stroke="#1B365D" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="417" y="93.5" fill="#1F2937" font-size="13" font-weight="600" text-anchor="middle">Post-Train</text>
   </g>
 
-  <!-- 3 · Condensation (bottom-right) -->
+  <!-- 3 · Condensation (cx=600) -->
   <g>
-    <rect x="540" y="242" width="160" height="32" rx="5" fill="#1B365D"/>
-    <text x="620" y="264" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">Condensation</text>
-    <path d="M 620 274 L 620 288 M 520 288 L 720 288 M 520 288 L 520 300 M 620 288 L 620 300 M 720 288 L 720 300" fill="none" stroke="#1B365D" stroke-opacity="0.55" stroke-width="1.4"/>
-    <rect x="472" y="300" width="96" height="30" rx="4" fill="#F4F6F9" stroke="#1B365D" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="520" y="320" fill="#1F2937" font-size="16" font-weight="600" text-anchor="middle">prune</text>
-    <rect x="572" y="300" width="96" height="30" rx="4" fill="#F4F6F9" stroke="#1B365D" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="620" y="320" fill="#1F2937" font-size="16" font-weight="600" text-anchor="middle">tokenize</text>
-    <rect x="672" y="300" width="96" height="30" rx="4" fill="#F4F6F9" stroke="#1B365D" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="720" y="320" fill="#1F2937" font-size="16" font-weight="600" text-anchor="middle">chain</text>
+    <rect x="524" y="14" width="152" height="34" rx="6" fill="#1B365D"/>
+    <text x="600" y="36.5" fill="#FFFFFF" font-size="16" font-weight="700" text-anchor="middle">Condensation</text>
+    <path d="M 600 48 L 600 62 M 543 62 L 657 62 M 543 62 L 543 74 M 657 62 L 657 74" fill="none" stroke="#1B365D" stroke-opacity="0.52" stroke-width="1.4"/>
+    <rect x="490" y="74" width="106" height="30" rx="5" fill="#F5F7FA" stroke="#1B365D" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="543" y="93.5" fill="#1F2937" font-size="13" font-weight="600" text-anchor="middle">Compress</text>
+    <rect x="604" y="74" width="106" height="30" rx="5" fill="#F5F7FA" stroke="#1B365D" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="657" y="93.5" fill="#1F2937" font-size="13" font-weight="600" text-anchor="middle">Latent CoT</text>
   </g>
 
-  <!-- 4 · Deployment (bottom-left) -->
+  <!-- 4 · Deployment (cx=840) -->
   <g>
-    <rect x="100" y="242" width="160" height="32" rx="5" fill="#1B365D"/>
-    <text x="180" y="264" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">Deployment</text>
-    <path d="M 180 274 L 180 288 M 80 288 L 280 288 M 80 288 L 80 300 M 180 288 L 180 300 M 280 288 L 280 300" fill="none" stroke="#1B365D" stroke-opacity="0.55" stroke-width="1.4"/>
-    <rect x="32" y="300" width="96" height="30" rx="4" fill="#F4F6F9" stroke="#1B365D" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="80" y="320" fill="#1F2937" font-size="16" font-weight="600" text-anchor="middle">search</text>
-    <rect x="132" y="300" width="96" height="30" rx="4" fill="#F4F6F9" stroke="#1B365D" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="180" y="320" fill="#1F2937" font-size="16" font-weight="600" text-anchor="middle">evaluate</text>
-    <rect x="232" y="300" width="96" height="30" rx="4" fill="#F4F6F9" stroke="#1B365D" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="280" y="320" fill="#1F2937" font-size="16" font-weight="600" text-anchor="middle">generate</text>
+    <rect x="764" y="14" width="152" height="34" rx="6" fill="#1B365D"/>
+    <text x="840" y="36.5" fill="#FFFFFF" font-size="16" font-weight="700" text-anchor="middle">Deployment</text>
+    <path d="M 840 48 L 840 62 M 783 62 L 897 62 M 783 62 L 783 74 M 897 62 L 897 74" fill="none" stroke="#1B365D" stroke-opacity="0.52" stroke-width="1.4"/>
+    <rect x="730" y="74" width="106" height="30" rx="5" fill="#F5F7FA" stroke="#1B365D" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="783" y="93.5" fill="#1F2937" font-size="13" font-weight="600" text-anchor="middle">Scale Deploy</text>
+    <rect x="844" y="74" width="106" height="30" rx="5" fill="#F5F7FA" stroke="#1B365D" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="897" y="93.5" fill="#1F2937" font-size="13" font-weight="600" text-anchor="middle">Evaluate</text>
   </g>
 
-  <!-- loop arrows (clockwise: Data → Modeling → Condensation → Deployment → Data), slim straight -->
-  <line x1="334" y1="66" x2="462" y2="66" stroke="#1B365D" stroke-width="1.4" marker-end="url(#rsiArrow)"/>
-  <line x1="620" y1="120" x2="620" y2="236" stroke="#1B365D" stroke-width="1.4" marker-end="url(#rsiArrow)"/>
-  <line x1="466" y1="286" x2="338" y2="286" stroke="#1B365D" stroke-width="1.4" marker-end="url(#rsiArrow)"/>
-  <line x1="180" y1="236" x2="180" y2="120" stroke="#1B365D" stroke-width="1.4" marker-end="url(#rsiArrow)"/>
+  <!-- Forward arrows: Data → Modeling → Condensation → Deployment -->
+  <line x1="204" y1="31" x2="275" y2="31" stroke="#1B365D" stroke-width="1.8" marker-end="url(#arrNavy)"/>
+  <line x1="444" y1="31" x2="515" y2="31" stroke="#1B365D" stroke-width="1.8" marker-end="url(#arrNavy)"/>
+  <line x1="684" y1="31" x2="755" y2="31" stroke="#1B365D" stroke-width="1.8" marker-end="url(#arrNavy)"/>
 
-  <!-- center -->
-  <text x="400" y="183" fill="#1B365D" font-size="22" font-weight="700" text-anchor="middle">Token Orchestration Towards RSI</text>
+  <!-- Solid-then-dashed relay backflow: Deployment —[solid navy]→ Backflow —[dashed ivy green]→ Data -->
+  <rect x="424" y="138" width="112" height="32" rx="5.5" fill="#EAF4EE" stroke="#1D5B3A" stroke-opacity="0.82" stroke-width="1.3"/>
+  <text x="480" y="159" fill="#1D5B3A" font-size="14" font-weight="700" text-anchor="middle">Backflow</text>
+
+  <path d="M 840 116 L 840 154 L 541 154" fill="none" stroke="#1B365D" stroke-width="1.75" marker-end="url(#arrNavy)"/>
+  <text x="694" y="182" fill="#1B365D" font-size="13" font-weight="600" text-anchor="middle">Billion-Scale Feedback &amp; Multi-Turn Evaluation</text>
+
+  <path d="M 424 154 L 120 154 L 120 120" fill="none" stroke="#1D5B3A" stroke-width="1.75" stroke-dasharray="6,4" marker-end="url(#arrGreen)"/>
+  <text x="268" y="182" fill="#1D5B3A" font-size="13" font-weight="600" text-anchor="middle">Toward Recursive Self-Improvement (RSI)</text>
 </svg>

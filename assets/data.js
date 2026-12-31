@@ -5,7 +5,7 @@
 const PROFILE = {
   name: "Chen Ju",
   nameZh: "鞠陈",
-  role: "Research Scientist & Technical Lead (Alibaba Star), Future Life Laboratory, Alibaba Group",
+  role: "Research Scientist & Technical Lead (Alibaba Star), Future Life Laboratory, Alibaba",
   location: "Hangzhou, China",
   emails: ["cju" + ".void" + "@" + "gmail" + "." + "com"],
   links: [
@@ -14,23 +14,23 @@ const PROFILE = {
     { label: "DBLP", url: "https://dblp.org/pid/221/1300.html", text: "dblp.org/pid/221/1300.html" }
   ],
   interests: [
-    "Multimodal Foundation Models",
-    "Audio-Visual-Language Alignment",
+    "Token Orchestration Toward Recursive Self-Improvement (Token RSI)",
+    "Multimodal Foundation Models & Native Alignment",
     "Video Understanding & Generation",
-    "Token Orchestration Towards Recursive Self-Improvement (Token RSI)"
+    "Multimodal Agentic Systems"
   ],
   bio: [
-    "I joined Alibaba Group through the <strong>Alibaba Star</strong> Flagship Talent Program as a Research Scientist and Technical Lead, leading a multimodal research group focusing on multimodal foundation models and agentic systems, serving audio-visual-language pre-training alignment, understanding, and interactive generation. From 2025 to 2026, I led the <a href=\"https://arxiv.org/abs/2602.13704\" target=\"_blank\" rel=\"noopener\">Pailitao-VL</a> work (Industry Thousand-GPU Flagship Technical Report), which received the <strong>Alibaba Group Business Group Technical Breakthrough Award</strong> and earned me the <em>Outstanding Star</em> award. To date, I am fortunate to have 27+ papers accepted at top-tier conferences and journals (17+ CCF-A/ECCV), and I hope to have played a small part in advancing AGI.",
-    "From 2024 to 2026, I completed a Joint Industry–Academia Postdoctoral Fellowship (rated <strong>“Excellent”</strong>) at the State Key Laboratory of CAD&amp;CG, Zhejiang University with Alibaba Group, exploring unified architectures and paradigms for next-generation vision-language foundation models. I was also recognized as a <strong>Senior Engineer, Zhejiang Province</strong> and <strong>Hangzhou High-Level Talent (Class D)</strong>.",
-    "I received my Ph.D. in Information and Communication Engineering from Shanghai Jiao Tong University in 2024. During my Ph.D., my first-author paper <a href=\"https://arxiv.org/abs/2112.04478\" target=\"_blank\" rel=\"noopener\">EVL</a> was recognized as an <strong>OpenAlex Top 0.4% High-Impact Paper</strong> and a <strong>Top-15 Most Influential ECCV 2022 Paper</strong>. I was selected for multiple 2024 Top Talent Programs by Technology Companies (Alibaba Star, Tencent Project UP, Baidu AIDU, etc.). Earlier, I collaborated with the WeChat team at Tencent on Chinese image–text–video–music foundation models (WeMM, WeCLIP, WeMU) and with the PanGu team at Huawei on VLMs for B-side industrial scenarios. I received my B.Eng. from the University of Electronic Science and Technology of China in 2018 with the honor of Outstanding Graduate."
+    "I joined Alibaba through the <strong>Alibaba Star</strong> Flagship Talent Program as a Research Scientist and Technical Lead, leading a multimodal research group focusing on multimodal foundation models and agentic systems, serving audio-visual-language pre-training alignment, understanding, and interactive generation. From 2025 to 2026, I led the <a href=\"https://arxiv.org/abs/2602.13704\" target=\"_blank\" rel=\"noopener\">Pailitao-VL</a> work (Industry Flagship Technical Report), which received the <strong>Alibaba Technical Breakthrough Award</strong> and earned me the <em>Outstanding Star</em> award. To date, I am fortunate to have 27+ papers accepted at top-tier conferences and journals (17+ CCF-A/ECCV), and I hope to have played a small part in advancing AGI.",
+    "From 2024 to 2026, I completed a Joint Industry–Academia Postdoctoral Fellowship (rated <strong>“Excellent”</strong>) at the State Key Laboratory of CAD&amp;CG, Zhejiang University with Alibaba, exploring unified architectures and paradigms for next-generation vision-language foundation models. I was also recognized as a <strong>Senior Engineer, Zhejiang Province</strong> and <strong>Hangzhou High-Level Talent</strong>.",
+    "I received my Ph.D. in Information and Communication Engineering from Shanghai Jiao Tong University in 2024. During my Ph.D., my first-author paper <a href=\"https://arxiv.org/abs/2112.04478\" target=\"_blank\" rel=\"noopener\">EVL</a> was recognized as an <a href=\"https://openalex.org/W4312480274\" target=\"_blank\" rel=\"noopener\"><strong>OpenAlex Top 0.4% High-Impact Paper</strong></a> and a <a href=\"https://resources.paperdigest.org/2023/09/most-influential-eccv-papers-2023-09/\" target=\"_blank\" rel=\"noopener\"><strong>Top-15 Most Influential ECCV 2022 Paper</strong></a>. I was selected for multiple 2024 Top Talent Programs by Technology Companies (Alibaba Star, Tencent Project UP, Baidu AIDU, etc.). Earlier, I collaborated with the WeChat team at Tencent on Chinese image–text–video–music foundation models (WeMM, WeCLIP, WeMU) and with the PanGu team at Huawei on VLMs for B-side industrial scenarios. I received my B.Eng. from the University of Electronic Science and Technology of China in 2018 with the honor of Sichuan Outstanding Graduate."
   ],
 };
 
 /* Key metrics for the four-tile contact/metrics row. Google Scholar: Dec 2026 snapshot. */
-const GS_METRICS = { citations: "1,942", hIndex: "19", i10: "21" };
-const FLAGSHIP = { name: "EVL", n: "760+", tag: "Top 0.4% High-Impact" };
+const GS_METRICS = { citations: "1,940+", hIndex: "19", i10: "21" };
+const FLAGSHIP = { name: "EVL", n: "760+", tag: "FWCI 29.0 · OpenAlex Top 0.4%" };
 /* One-line positioning statement shown under the role line. */
-const TAGLINE = "Building self-evolving multimodal foundation models — from tokens to agents, from alignment to understanding to generation.";
+const TAGLINE = "Building self-evolving multimodal foundation models via Token RSI — from tokens to agents, across data → experience → world.";
 
 /* News — merged under "Latest Highlights"; only milestones NOT already covered by the featured cards. */
 const NEWS = [
@@ -50,8 +50,8 @@ const FEATURED = ["pailitao", "triad", "primitok", "spsr", "folder", "exploremor
 /* Five research interests — 5 boxes at the top of the Research section.
    Token RSI is the wide (full-width) top box; the other four sit in a 2x2 grid below. */
 const RESEARCH_INTERESTS = [
-  { title: "Token Orchestration Towards Recursive Self-Improvement (Token RSI)", wide: true,
-    desc: "Unlike text-only LLMs, multimodal streams (image, video, audio) are high-dimensional yet semantically sparse, so I treat tokens as the unified unit of computation — a self-evolving loop across the full lifecycle: Data (see · hear · govern) → Modeling (pre-train · post-train · collaborate) → Condensation (prune · tokenize · chain) → Deployment (search · evaluate · generate) → backflow to Data, feeding the next round." },
+  { title: "Token Orchestration Toward Recursive Self-Improvement (Token RSI)", wide: true,
+    desc: "Unlike compact text, image, video, and audio signals are high-dimensional yet semantically sparse. I orchestrate tokens across their full lifecycle — Data (Tokenize · Govern) → Modeling (Pre-Train · Post-Train) → Condensation (Compress · Latent CoT) → Deployment (Scale Deploy · Evaluate) → Data Backflow — and progressively scale closed-loop self-evolution across three horizons: Data → Experience → World." },
   { title: "Multimodal Foundation Models",
     desc: "Pre-Training, Continual-Training, Post-Training, Reasoning, RL, MoE and Interleaved Learning; Data Compression, Distillation and Synthesis." },
   { title: "Audio-Visual-Language Alignment",
@@ -79,29 +79,26 @@ const AREAS = [
 /* Token RSI — third Publications view: a four-stage loop (Data → Modeling → Condensation → Deployment)
    closed by a backflow (MM-DataLoop). Items reference PAPERS ids; role = Chen Ju's authorship role. */
 const TOKEN_RSI = {
-  lead: '<strong>Token RSI — Token Orchestration Towards Recursive Self-Improvement.</strong> Unlike text-only LLMs, real-world multimodal streams (image, video, audio) are intrinsically high-dimensional yet sparse in semantic density, so I treat tokens as the unified unit of computation and explore token orchestration for multimodal foundation models towards recursive self-improvement, culminating in a self-evolving loop that spans the full lifecycle: <strong>Data</strong> (see · hear · govern) → <strong>Modeling</strong> (pre-train · post-train · collaborate) → <strong>Condensation</strong> (prune · tokenize · chain) → <strong>Deployment</strong> (search · evaluate · generate) → backflow to <strong>Data</strong>. Data feeds modeling, modeling is condensed into tokens, tokens are deployed at scale — and deployment feeds the next round of data back into the loop, closing a recursive, self-improving cycle.',   stages: [
-    { name: "Data", sub: "see · hear · govern", items: [
-      { tag: "see", id: "divide-conquer", role: "1st author" },
-      { tag: "hear", id: "avs-ufe", role: "4th author" },
-      { tag: "govern", id: "squeeze", role: "co-corresponding" }
+  lead: '<strong>Token Orchestration Toward Recursive Self-Improvement (Token RSI).</strong> Unlike compact text, real-world multimodal signals (image, video, audio) are massive yet semantically sparse, making token-level representation and efficiency the central bottleneck of scaling. I orchestrate the full token lifecycle — <strong>Data</strong> (Tokenize · Govern) → <strong>Modeling</strong> (Pre-Train · Post-Train) → <strong>Condensation</strong> (Compress · Latent CoT) → <strong>Deployment</strong> (Scale Deploy · Evaluate) — and close the loop via automated <strong>Backflow</strong> from billion-scale feedback and multi-turn diagnostics, advancing multimodal foundation models from static fitting toward continuous self-evolution across three closed-loop horizons: <strong>Data → Experience → World</strong>.',
+  stages: [
+    { name: "Data", sub: "Tokenize · Govern", items: [
+      { tag: "Adaptive Tokenization", id: "primitok", role: "corresponding" },
+      { tag: "Fine-Grained Governance", id: "squeeze", role: "co-corresponding" }
     ] },
-    { name: "Modeling", sub: "pre-train · post-train · collaborate", items: [
-      { tag: "pre-train", id: "holism", role: "co-first & co-corresponding" },
-      { tag: "post-train", id: "evl", role: "1st author" },
-      { tag: "collaborate", id: "distill-vlp", role: "1st author · co-first" }
+    { name: "Modeling", sub: "Pre-Train · Post-Train", items: [
+      { tag: "Pre-Training Alignment", id: "holism", role: "co-first & co-corresponding" },
+      { tag: "Post-Training Adaptation", id: "evl", role: "1st author" }
     ] },
-    { name: "Condensation", sub: "prune · tokenize · chain", items: [
-      { tag: "prune", id: "turbo", role: "co-first" },
-      { tag: "tokenize", id: "primitok", role: "corresponding" },
-      { tag: "chain", id: "spsr", role: "3rd author" }
+    { name: "Condensation", sub: "Compress · Latent CoT", items: [
+      { tag: "Perceptual Compression", id: "turbo", role: "co-first" },
+      { tag: "Reasoning Condensation", id: "spsr", role: "3rd author" }
     ] },
-    { name: "Deployment", sub: "search · evaluate · generate", items: [
-      { tag: "search", id: "pailitao", role: "corresponding" },
-      { tag: "evaluate", id: "triad", role: "co-corresponding" },
-      { tag: "generate", id: "wearanyway", role: "4th author" }
+    { name: "Deployment", sub: "Scale Deploy · Evaluate", items: [
+      { tag: "Industrial Deployment", id: "pailitao", role: "corresponding" },
+      { tag: "Multi-Turn Evaluation", id: "triad", role: "co-corresponding" }
     ] }
   ],
-  backflow: { tag: "RSI Loop", id: "mmdataloop", role: "corresponding" }
+  backflow: { tag: "High-Quality Token Data", id: "mmdataloop", role: "corresponding" }
 };
 
 /* Google Scholar citations (2026-12-27 snapshot) — used to order papers inside each By-Topic group (impact, not year). */
@@ -174,7 +171,7 @@ const PAPERS = [
     id: "pailitao", area: "area1", year: 2026, selected: true, img: "assets/img/hl/pailitao.jpg",
     title: "Pailitao-VL: Unified Embedding and Reranker for Real-Time Multi-Modal Industrial Search",
     authors: ["Lei Chen", "Chen Ju†", "Xu Chen", "Zhicheng Wang", "Yuheng Jiao", "Hongfeng Zhan", "Zhaoyang Li", "Shihao Xu", "Zhixiang Zhao", "Tong Jia", "Lin Li", "Yuan Gao", "Jun Song", "Jinsong Lan", "Xiaoyong Zhu", "Bo Zheng"],
-    venue: "Industry Thousand-GPU Flagship Technical Report, 2026",
+    venue: "Industry Flagship Technical Report, 2026",
     links: { paper: "https://arxiv.org/abs/2602.13704" },
     summary: "Reformulates billion-scale multimodal search into prototype-anchored absolute ID recognition with compare-and-calibrate listwise generative reranking."
   },
@@ -351,7 +348,7 @@ const PAPERS = [
     id: "fishflow", area: "area5", year: 2026, selected: false,
     title: "FishFlow: A LLM-Empowered Dynamic Pricing Framework for Online Fleamarket Platform",
     authors: ["Kakam Chong", "Xu Yan", "Shuai Xiao", "Ming Chen", "Chen Ju", "Fei Huang", "Yuantao Gu", "Shuguang Han", "Jufeng Chen"],
-    venue: "WWW 2026 (Industry Track)",
+    venue: "WWW 2026",
     links: { paper: "https://dl.acm.org/doi/10.1145/3774904.3792833" },
     summary: "An LLM-empowered dynamic pricing framework for an online fleamarket platform."
   },
@@ -432,28 +429,27 @@ const PAPERS = [
 
 /* Honors — shown in the merged "Experience & Honors" section right below EXPERIENCE. */
 const HONORS = [
-  { year: "2026", html: "<b>Senior Engineer</b>, <b>Zhejiang Province</b>" },
-  { year: "2026", html: "<b>Hangzhou High-Level Talent (Class D)</b>" },
-  { year: "2025", html: "<b>Alibaba Group Business Group Technical Breakthrough Award</b>",
-    sub: '<a href="https://arxiv.org/abs/2602.13704" target="_blank" rel="noopener">Pailitao-VL</a>: Industry-Leading Multimodal Representation Paradigm and Industry’s First Listwise System-One Decision Model (JEV)' },
+  { year: "2027", html: "<b>Senior Engineer</b>, <b>Zhejiang Province</b>" },
+  { year: "2026", html: "<b>Hangzhou High-Level Talent</b>" },
+  { year: "2025", html: "<b>Alibaba Technical Breakthrough Award</b>",
+    sub: '<a href="https://arxiv.org/abs/2602.13704" target="_blank" rel="noopener">Pailitao-VL</a>: Industry-Leading Multimodal Representation Paradigm &amp; Industry’s First Listwise System-One Decision Model (JEV)<br>Industry-Defining Technical Paradigm (Followed &amp; Cited by <a href="https://arxiv.org/abs/2608.02148" target="_blank" rel="noopener">ByteDance</a>, Tencent, and RedNote)' },
   { year: "2024", html: '<b><a href="https://openalex.org/W4312480274" target="_blank" rel="noopener">OpenAlex Top 0.4% High-Impact Paper</a></b> · <b><a href="https://resources.paperdigest.org/2023/09/most-influential-eccv-papers-2023-09/" target="_blank" rel="noopener">Top-15 Most Influential ECCV 2022 Paper</a></b>',
-    sub: '<a href="https://arxiv.org/abs/2112.04478" target="_blank" rel="noopener">ECCV\'22 EVL</a> · OpenAlex: Citation Percentile 0.9962, FWCI 29.0 (≈29× Field Avg.) · PaperDigest, 2023-09 Edition' },
+    sub: '<a href="https://arxiv.org/abs/2112.04478" target="_blank" rel="noopener">EVL</a> (Universal Multimodal Video Post-Training) · FWCI 29.0 (≈29× Field Avg.) · 760+ Citations Across 40 Countries &amp; 500+ Institutions<br>Cited by <em>Nature Methods / MI</em>, <em>Cell Patterns</em> &amp; <em>Google</em> · Pioneering Standard Paradigm for Video Post-Training &amp; Open-Set Understanding' },
   { year: "2024", html: "<b>Top Talent Programs by Technology Companies</b>",
     sub: "Alibaba Star, Tencent Project UP, Baidu AIDU, Kuaishou KStar, Ant Star, JD DMT" }
 ];
 
-/* Education & experience — reverse chronological; honors tied to a degree/position are folded into that entry
-   (moved out of HONORS: Alibaba Star & Outstanding Star, ZJU Excellent Postdoc, CMIC Scholarship, UESTC Outstanding Graduate, National Undergraduate Scholarship). */
+/* Education & experience — reverse chronological; honors tied to a degree/position are folded into that entry. */
 const EXPERIENCE = [
-  { yr: "2024–", title: "Research Scientist & Technical Lead (Alibaba Star)", org: "Future Life Laboratory, Alibaba Group",
+  { yr: "2024–", title: "Research Scientist &amp; Technical Lead (Alibaba Star)", org: "Future Life Laboratory, Alibaba Group",
     note: "Alibaba Star (Flagship Talent Program, 2024) · Outstanding Star (2025)" },
   { yr: "2024–2026", title: "Joint Postdoctoral Fellow (Zhejiang University &amp; Alibaba Group)", org: "State Key Laboratory of CAD&amp;CG, Zhejiang University",
     note: "Advisors: <a href=\"https://cshen.github.io/\" target=\"_blank\" rel=\"noopener\">Prof. Chunhua Shen</a> &amp; <a href=\"https://is.nju.edu.cn/cy/main.htm\" target=\"_blank\" rel=\"noopener\">Prof. Ying Chen</a> · Postdoctoral Assessment: “Excellent” (2026)" },
   { yr: "2018–2024", title: "Ph.D. in Information and Communication Engineering", org: "Shanghai Jiao Tong University",
-    note: "Advisors: <a href=\"https://cmic.sjtu.edu.cn/wangyanfeng/\" target=\"_blank\" rel=\"noopener\">Prof. Yanfeng Wang</a> &amp; <a href=\"https://annzhanglion.github.io/\" target=\"_blank\" rel=\"noopener\">Prof. Ya Zhang</a> · CMIC Outstanding Scholarship (2020–2022)" },
-  { yr: "2018", title: "Exchange Student", org: "KU Leuven, Belgium" },
+    note: "Advisors: <a href=\"https://cmic.sjtu.edu.cn/wangyanfeng/\" target=\"_blank\" rel=\"noopener\">Prof. Yanfeng Wang</a>, <a href=\"https://annzhanglion.github.io/\" target=\"_blank\" rel=\"noopener\">Prof. Ya Zhang</a>, and <a href=\"https://weidixie.github.io/\" target=\"_blank\" rel=\"noopener\">Prof. Weidi Xie</a> · CMIC Outstanding Scholarship (2020–2022)" },
+  { yr: "2017", title: "Visiting Exchange Student", org: "KU Leuven (Belgium) &amp; University of Amsterdam (Netherlands)" },
   { yr: "2014–2018", title: "B.Eng. in Electronic Science and Technology", org: "University of Electronic Science and Technology of China",
-    note: "Outstanding Graduate (Top 1%) · National Undergraduate Scholarship (2015–2017)" }
+    note: "Sichuan Outstanding Graduate (Top 1%) · National Undergraduate Scholarship (2015–2017)" }
 ];
 
 /* Patents — 9 invention patents (5 granted at SJTU, 4 pending at Alibaba Group entities).
@@ -469,7 +465,7 @@ const PATENTS = [
     title: "基于属性分解-聚合的开放词汇语义分割方法及系统", org: "Shanghai Jiao Tong University" },
   { status: "Granted", no: "CN115272941B", app: "CN202211056034.3", date: "2025-09-02", pos: 2,
     title: "弱监督视频时序动作检测与分类方法及系统", org: "Shanghai Jiao Tong University",
-    note: "Transferred in 2026 (valued at ¥1.25M + 1% equity)" },
+    note: "Transferred in 2026 (valued at ¥1.25M + equity)" },
   { status: "Pending", no: "CN118365833A", app: "CN202410530557.X", date: "2024-07-19", pos: 4,
     title: "虚拟对象的生成方法、计算机终端、存储介质及产品", org: "淘宝（中国）软件有限公司" },
   { status: "Pending", no: "CN119337932A", app: "CN202411370683.X", date: "2025-01-21", pos: 1,
@@ -481,18 +477,18 @@ const PATENTS = [
 ];
 
 const SERVICE = [
-  { k: "Conference Reviewer", v: "NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, AAAI, IJCAI, ACM MM (several recognized as Top Reviewers)" },
+  { k: "Conference Reviewer", v: "NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, AAAI, IJCAI, ACM MM (Several Recognized as Top Reviewers)" },
   { k: "Journal Reviewer", v: "IEEE TPAMI, IEEE TIP, IJCV, IEEE TMM, IEEE TCSVT, Neural Processing Letters" },
-  { k: "Open Source", v: "official code and models released with our papers — " +
+  { k: "Open Source", v: "Official Code &amp; Models Released with Our Papers — " +
       '<a href="https://github.com/ju-chen/Efficient-Prompt" target="_blank" rel="noopener">Efficient-Prompt</a>, ' +
       '<a href="https://github.com/anakin-skywalker-Joseph/Folder" target="_blank" rel="noopener">Folder</a>, ' +
       '<a href="https://github.com/anakin-skywalker-Joseph/Holistic-CLIP" target="_blank" rel="noopener">Holistic-CLIP</a>, ' +
       '<a href="https://github.com/jinxiang-liu/SSL-TIE" target="_blank" rel="noopener">SSL-TIE</a>, ' +
-      '<a href="https://github.com/jinxiang-liu/anno-free-AVS" target="_blank" rel="noopener">Anno-free-AVS</a>, ' +
+      '<a href="https://github.com/jinxiang-liu/anno-free-AVS" target="_blank" rel="noopener">Anno-Free-AVS</a>, ' +
       '<a href="https://github.com/jinxiang-liu/UFE-AVS" target="_blank" rel="noopener">UFE-AVS</a>, ' +
       '<a href="https://github.com/PeisenZhao/Bottom-Up-TAL-with-MR" target="_blank" rel="noopener">Bottom-Up-TAL</a>, and ' +
       '<a href="https://github.com/Xu3XiWang/PDF-VLM2Vec" target="_blank" rel="noopener">PDF-VLM2Vec</a>; ' +
-      'benchmarks: the <a href="https://huggingface.co/datasets/chaofanma/Fantastic-Beasts" target="_blank" rel="noopener">Fantastic Beasts dataset</a> and ' +
+      'Benchmarks: <a href="https://huggingface.co/datasets/chaofanma/Fantastic-Beasts" target="_blank" rel="noopener">Fantastic Beasts Dataset</a> and ' +
       '<a href="https://github.com/simonmonmonn/TRIAD" target="_blank" rel="noopener">TRIAD</a> ' +
       '(<a href="https://huggingface.co/spaces/sisisisis/TRIAD-Leaderboard" target="_blank" rel="noopener">Hugging Face Leaderboard</a>).' }
 ];
