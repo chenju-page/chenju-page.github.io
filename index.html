@@ -126,7 +126,7 @@
     });
     $("#contact-list").innerHTML = contactRows.join("");
     $("#gs-stats").innerHTML = "<b>Google Scholar:</b> " + GS_METRICS.citations + " citations<br>h-index <b>" + GS_METRICS.hIndex + "</b> · i10-index <b>" + GS_METRICS.i10 + "</b><br><span class=\"asof\">As of Dec 2026</span>";
-    $("#fl-line").innerHTML = "<b>Flagship First-Author Paper:</b> " + FLAGSHIP.name + "<br>" + FLAGSHIP.n + " citations · " + FLAGSHIP.tag;
+    $("#fl-line").innerHTML = "<b>Flagship First-Author Paper:</b> " + FLAGSHIP.name + "<br>" + FLAGSHIP.n + " citations · " + FLAGSHIP.tag + "<br>" + FLAGSHIP.note;
 
     /* ---------- Shared formatters ---------- */
     function fmtAuthor(a, withStar) {

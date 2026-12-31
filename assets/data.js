@@ -28,7 +28,7 @@ const PROFILE = {
 
 /* Key metrics for the four-tile contact/metrics row. Google Scholar: Dec 2026 snapshot. */
 const GS_METRICS = { citations: "1,940+", hIndex: "19", i10: "21" };
-const FLAGSHIP = { name: "EVL", n: "760+", tag: "FWCI 29.0 · OpenAlex Top 0.4%" };
+const FLAGSHIP = { name: "EVL", n: "760+", tag: "FWCI 29.0", note: "Top-15 ECCV 2022 · OpenAlex Top 0.4%" };
 /* One-line positioning statement shown under the role line. */
 const TAGLINE = "Building self-evolving multimodal foundation models via Token RSI — from tokens to agents, across data → experience → world.";
 
@@ -82,23 +82,23 @@ const TOKEN_RSI = {
   lead: '<strong>Token Orchestration Toward Recursive Self-Improvement (Token RSI).</strong> Unlike compact text, real-world multimodal signals (image, video, audio) are massive yet semantically sparse, making token-level representation and efficiency the central bottleneck of scaling. I orchestrate the full token lifecycle — <strong>Data</strong> (Tokenize · Govern) → <strong>Modeling</strong> (Pre-Train · Post-Train) → <strong>Condensation</strong> (Compress · Latent CoT) → <strong>Deployment</strong> (Scale Deploy · Evaluate) — and close the loop via automated <strong>Backflow</strong> from billion-scale feedback and multi-turn diagnostics, advancing multimodal foundation models from static fitting toward continuous self-evolution across three closed-loop horizons: <strong>Data → Experience → World</strong>.',
   stages: [
     { name: "Data", sub: "Tokenize · Govern", items: [
-      { tag: "Elastic Tokenization", id: "primitok", role: "corresponding" },
-      { tag: "Fine-Grained Governance", id: "squeeze", role: "co-corresponding" }
+      { tag: "Tokenization", id: "primitok", role: "corresponding" },
+      { tag: "Governance", id: "squeeze", role: "co-corresponding" }
     ] },
     { name: "Modeling", sub: "Pre-Train · Post-Train", items: [
-      { tag: "Pre-Training Alignment", id: "holism", role: "co-first & co-corresponding" },
-      { tag: "Post-Training Adaptation", id: "evl", role: "1st author" }
+      { tag: "Pre-Training", id: "holism", role: "co-first & co-corresponding" },
+      { tag: "Post-Training", id: "evl", role: "1st author" }
     ] },
     { name: "Condensation", sub: "Compress · Latent CoT", items: [
-      { tag: "Perceptual Compression", id: "turbo", role: "co-first" },
-      { tag: "Latent Reasoning", id: "spsr", role: "3rd author" }
+      { tag: "Compression", id: "turbo", role: "co-first" },
+      { tag: "Reasoning", id: "spsr", role: "3rd author" }
     ] },
     { name: "Deployment", sub: "Scale Deploy · Evaluate", items: [
-      { tag: "Industrial Deployment", id: "pailitao", role: "corresponding" },
-      { tag: "Multi-Turn Evaluation", id: "triad", role: "co-corresponding" }
+      { tag: "Production", id: "pailitao", role: "corresponding" },
+      { tag: "Evaluation", id: "triad", role: "co-corresponding" }
     ] }
   ],
-  backflow: { tag: "High-Quality Token Data", id: "mmdataloop", role: "corresponding" }
+  backflow: { tag: "Loop", id: "mmdataloop", role: "corresponding" }
 };
 
 /* Google Scholar citations (2026-12-27 snapshot) — used to order papers inside each By-Topic group (impact, not year). */
