@@ -20,9 +20,9 @@ const PROFILE = {
     "Multimodal Agentic Systems"
   ],
   bio: [
-    "I joined Alibaba through the <strong>Alibaba Star</strong> Flagship Talent Program as a Research Scientist and Technical Lead, leading a multimodal research group focusing on multimodal foundation models and agentic systems, serving audio-visual-language pre-training alignment, understanding, and interactive generation. From 2025 to 2026, I led the <a href=\"https://arxiv.org/abs/2602.13704\" target=\"_blank\" rel=\"noopener\">Pailitao-VL</a> work (Industry Flagship Technical Report), which received the <strong>Alibaba Technical Breakthrough Award</strong> and earned me the <em>Outstanding Star</em> award. To date, I am fortunate to have 27+ papers accepted at top-tier conferences and journals (17+ CCF-A/ECCV), and I hope to have played a small part in advancing AGI.",
-    "From 2024 to 2026, I completed a Joint Industry–Academia Postdoctoral Fellowship (rated <strong>“Excellent”</strong>) at the State Key Laboratory of CAD&amp;CG, Zhejiang University with Alibaba, exploring unified architectures and paradigms for next-generation vision-language foundation models. I was also recognized as a <strong>Senior Engineer, Zhejiang Province</strong> and <strong>Hangzhou High-Level Talent</strong>.",
-    "I received my Ph.D. in Information and Communication Engineering from Shanghai Jiao Tong University in 2024. During my Ph.D., my first-author paper <a href=\"https://arxiv.org/abs/2112.04478\" target=\"_blank\" rel=\"noopener\">EVL</a> was recognized as an <a href=\"https://openalex.org/W4312480274\" target=\"_blank\" rel=\"noopener\"><strong>OpenAlex Top 0.4% High-Impact Paper</strong></a> and a <a href=\"https://resources.paperdigest.org/2023/09/most-influential-eccv-papers-2023-09/\" target=\"_blank\" rel=\"noopener\"><strong>Top-15 Most Influential ECCV 2022 Paper</strong></a>. I was selected for multiple 2024 Top Talent Programs by Technology Companies (Alibaba Star, Tencent Project UP, Baidu AIDU, etc.). Earlier, I collaborated with the WeChat team at Tencent on Chinese image–text–video–music foundation models (WeMM, WeCLIP, WeMU) and with the PanGu team at Huawei on VLMs for B-side industrial scenarios. I received my B.Eng. from the University of Electronic Science and Technology of China in 2018 with the honor of Sichuan Outstanding Graduate."
+    "I joined Alibaba through the <strong>Alibaba Star</strong> Flagship Talent Program as a Research Scientist and Technical Lead, leading a 10-person algorithm team focusing on multimodal foundation models and agentic systems across native audio-visual-language pre-training, unified understanding &amp; generation, and closed-loop self-evolution. From 2025 to 2026, I led the <a href=\"https://arxiv.org/abs/2602.13704\" target=\"_blank\" rel=\"noopener\">Pailitao-VL</a> work (Industry Thousand-GPU Flagship Technical Report, serving hundred-million-scale daily requests), which received the <strong>Alibaba Technical Breakthrough Award</strong> and earned me the <em>Outstanding Star</em> award. To date, I am fortunate to have 27+ papers accepted at top-tier conferences and journals (17+ CCF-A/ECCV), and I hope to have played a small part in advancing AGI.",
+    "From 2024 to 2026, I completed a Joint Industry–Academia Postdoctoral Fellowship (rated <strong>“Excellent”</strong>) at the State Key Laboratory of CAD&amp;CG, Zhejiang University with Alibaba, advancing native architectures, token orchestration, and self-evolving paradigms deployed across hundred-million-scale industrial scenarios. I was also recognized as a <strong>Senior Engineer, Zhejiang Province</strong> and <strong>Hangzhou High-Level Talent</strong>.",
+    "I received my Ph.D. from Shanghai Jiao Tong University in 2024. During my Ph.D., my first-author paper <a href=\"https://arxiv.org/abs/2112.04478\" target=\"_blank\" rel=\"noopener\">EVL</a> was recognized as an <a href=\"https://openalex.org/W4312480274\" target=\"_blank\" rel=\"noopener\"><strong>OpenAlex Top 0.4% High-Impact Paper</strong></a> and a <a href=\"https://resources.paperdigest.org/2023/09/most-influential-eccv-papers-2023-09/\" target=\"_blank\" rel=\"noopener\"><strong>Top-15 Most Influential ECCV 2022 Paper</strong></a>. I was selected for multiple 2024 Top Talent Programs by Technology Companies (Alibaba Star, Tencent Project UP, Baidu AIDU, etc.). Earlier, I collaborated with the WeChat team at Tencent on Chinese image–text–video–music foundation models (WeCLIP, WeMM, WeMU) and with the PanGu team at Huawei on industrial video understanding and open-vocabulary perception. I received my B.Eng. from the University of Electronic Science and Technology of China in 2018 with the honor of Sichuan Outstanding Graduate."
   ],
 };
 
@@ -478,7 +478,9 @@ const PATENTS = [
 
 const SERVICE = [
   { k: "Conference Reviewer", v: "NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, AAAI, IJCAI, ACM MM (Several Recognized as Top Reviewers)" },
-  { k: "Journal Reviewer", v: "IEEE TPAMI, IEEE TIP, IJCV, IEEE TMM, IEEE TCSVT, Neural Processing Letters" },
+  { k: "Journal Reviewer", v: "IEEE TPAMI, IEEE TIP, IJCV, IEEE TMM, IEEE TCSVT" },
+  { k: "Mentoring", v: "Project Leader / Corresponding Author Advising Nearly 10 Graduate Students to Publish at CVPR, ICCV, ECCV, and ICLR, with Multiple Mentees Selected for Flagship AI Talent Programs (Tencent Project UP, Ant Star, etc.)." },
+  { k: "Collaborations", v: "Deep Research Collaborations with Leading Academic &amp; Industrial Labs Across University of Oxford, Télécom Paris, CUHK, NUS, Tsinghua, PKU, ZJU, SJTU, and Major Industrial AI Labs." },
   { k: "Open Source", v: "Official Code &amp; Models Released with Our Papers — " +
       '<a href="https://github.com/ju-chen/Efficient-Prompt" target="_blank" rel="noopener">Efficient-Prompt</a>, ' +
       '<a href="https://github.com/anakin-skywalker-Joseph/Folder" target="_blank" rel="noopener">Folder</a>, ' +
@@ -487,8 +489,12 @@ const SERVICE = [
       '<a href="https://github.com/jinxiang-liu/anno-free-AVS" target="_blank" rel="noopener">Anno-Free-AVS</a>, ' +
       '<a href="https://github.com/jinxiang-liu/UFE-AVS" target="_blank" rel="noopener">UFE-AVS</a>, ' +
       '<a href="https://github.com/PeisenZhao/Bottom-Up-TAL-with-MR" target="_blank" rel="noopener">Bottom-Up-TAL</a>, and ' +
-      '<a href="https://github.com/Xu3XiWang/PDF-VLM2Vec" target="_blank" rel="noopener">PDF-VLM2Vec</a>; ' +
+      '<a href="https://github.com/Xu3XiWang/PDF-VLM2Vec" target="_blank" rel="noopener">PDF-VLM2Vec</a> ' +
+      '(<a href="https://huggingface.co/BurgerCheng/PDF-VLM2Vec-Qwen2VL-2B" target="_blank" rel="noopener">HF 2B</a> / ' +
+      '<a href="https://huggingface.co/BurgerCheng/PDF-VLM2Vec-Qwen2VL-7B" target="_blank" rel="noopener">7B</a>), ' +
+      'Adapted for 7+ Backbones (LLaVA, VILA, Video-LLaVA, Qwen2-VL, etc.) &amp; OpenCLIP / VLMEvalKit (30+ Community Listings); ' +
       'Benchmarks: <a href="https://huggingface.co/datasets/chaofanma/Fantastic-Beasts" target="_blank" rel="noopener">Fantastic Beasts Dataset</a> and ' +
       '<a href="https://github.com/simonmonmonn/TRIAD" target="_blank" rel="noopener">TRIAD</a> ' +
-      '(<a href="https://huggingface.co/spaces/sisisisis/TRIAD-Leaderboard" target="_blank" rel="noopener">Hugging Face Leaderboard</a>).' }
+      '(<a href="https://huggingface.co/datasets/sisisisis/TRIAD-data" target="_blank" rel="noopener">HF Dataset</a> · ' +
+      '<a href="https://huggingface.co/spaces/sisisisis/TRIAD-Leaderboard" target="_blank" rel="noopener">HF Leaderboard</a>).' }
 ];
