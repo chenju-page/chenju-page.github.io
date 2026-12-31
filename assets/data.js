@@ -82,7 +82,7 @@ const TOKEN_RSI = {
   lead: '<strong>Token Orchestration Toward Recursive Self-Improvement (Token RSI).</strong> Unlike compact text, real-world multimodal signals (image, video, audio) are massive yet semantically sparse, making token-level representation and efficiency the central bottleneck of scaling. I orchestrate the full token lifecycle — <strong>Data</strong> (Tokenize · Govern) → <strong>Modeling</strong> (Pre-Train · Post-Train) → <strong>Condensation</strong> (Compress · Latent CoT) → <strong>Deployment</strong> (Scale Deploy · Evaluate) — and close the loop via automated <strong>Backflow</strong> from billion-scale feedback and multi-turn diagnostics, advancing multimodal foundation models from static fitting toward continuous self-evolution across three closed-loop horizons: <strong>Data → Experience → World</strong>.',
   stages: [
     { name: "Data", sub: "Tokenize · Govern", items: [
-      { tag: "Adaptive Tokenization", id: "primitok", role: "corresponding" },
+      { tag: "Elastic Tokenization", id: "primitok", role: "corresponding" },
       { tag: "Fine-Grained Governance", id: "squeeze", role: "co-corresponding" }
     ] },
     { name: "Modeling", sub: "Pre-Train · Post-Train", items: [
@@ -91,7 +91,7 @@ const TOKEN_RSI = {
     ] },
     { name: "Condensation", sub: "Compress · Latent CoT", items: [
       { tag: "Perceptual Compression", id: "turbo", role: "co-first" },
-      { tag: "Reasoning Condensation", id: "spsr", role: "3rd author" }
+      { tag: "Latent Reasoning", id: "spsr", role: "3rd author" }
     ] },
     { name: "Deployment", sub: "Scale Deploy · Evaluate", items: [
       { tag: "Industrial Deployment", id: "pailitao", role: "corresponding" },
