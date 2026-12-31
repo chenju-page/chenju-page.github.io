@@ -175,7 +175,7 @@ a.quick-tile:hover, a.quick-tile:focus-visible { border-color: var(--navy); text
 .exp-n { color: var(--muted); font-size: 0.94rem; margin-top: 2px; }
 .exp-list a { color: var(--navy); text-decoration: underline; text-decoration-color: #b9c7d9; text-underline-offset: 3px; }
 .exp-list a:hover { text-decoration-color: var(--navy); }
-.service-row { margin: 6px 0; font-size: 0.94rem; }
+.service-row { margin: 7px 0; font-size: 0.94rem; }
 .service-row .k { color: var(--ink); font-weight: 700; }
 .service-row a { color: var(--navy); text-decoration: underline; text-decoration-color: #b9c7d9; text-underline-offset: 3px; }
 .service-row a:hover { text-decoration-color: var(--navy); }
@@ -236,7 +236,7 @@ a.quick-tile:hover, a.quick-tile:focus-visible { border-color: var(--navy); text
 .rsi-body a { color: var(--navy); font-weight: 600; }
 .rsi-body .venue { white-space: normal; }
 .rsi-role { color: var(--faint); font-size: 0.8rem; }
-.rsi-back { grid-column: 1 / -1; justify-self: center; width: calc(62% + 40px); max-width: 100%; border: 1px solid #c3ddcd; border-left: 3.5px solid #1d5b3a; border-radius: 10px; padding: 10px 16px 6px; background: #f3faf6; }
+.rsi-back { grid-column: 1 / -1; justify-self: center; width: calc(62% + 40px); max-width: 100%; border: 1px solid #c3ddcd; border-left: 3.5px solid #1d5b3a; border-right: 3.5px solid #1d5b3a; border-radius: 10px; padding: 10px 16px 6px; background: #f3faf6; }
 .rsi-back .rsi-h { color: #1d5b3a; }
 .rsi-back .rsi-items li { border-top: 0; }
 

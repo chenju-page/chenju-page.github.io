@@ -477,8 +477,7 @@ const PATENTS = [
 ];
 
 const SERVICE = [
-  { k: "Conference Reviewer", v: "NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, AAAI, IJCAI, ACM MM (Several Recognized as Top Reviewers)" },
-  { k: "Journal Reviewer", v: "IEEE TPAMI, IEEE TIP, IJCV, IEEE TMM, IEEE TCSVT" },
+  { k: "Reviewer", v: "NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, AAAI, IJCAI, ACM MM (Several Recognized as Top Reviewers); IEEE TPAMI, IEEE TIP, IJCV, IEEE TMM, IEEE TCSVT." },
   { k: "Mentoring", v: "Project Leader / Corresponding Author Advising Nearly 10 Graduate Students to Publish at CVPR, ICCV, ECCV, and ICLR, with Multiple Mentees Selected for Flagship AI Talent Programs (Tencent Project UP, Ant Star, etc.)." },
   { k: "Collaborations", v: "Deep Research Collaborations with Leading Academic &amp; Industrial Labs Across University of Oxford, Télécom Paris, CUHK, NUS, Tsinghua, PKU, ZJU, SJTU, and Major Industrial AI Labs." },
   { k: "Open Source", v: "Official Code &amp; Models Released with Our Papers — " +
